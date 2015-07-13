@@ -12,6 +12,8 @@ play game -> get as far as you can -> collect coins
 Use coins in shop -> get upgrades -> play game
 
 * Fight mechanics
+    * slayin/rogue legacy-ish
+    * infinite runner
 * Door mechanics
     * 2-3 doors at the end of every room
     * Able to loop back to first room to backtrack?
@@ -44,7 +46,7 @@ Use coins in shop -> get upgrades -> play game
 ##LEVEL DESIGN
 * Randomly select which room comes next (within constraints based on room #)
 * Rooms will start/end in a generally straight line
-* Platforms
+* *Platforms
 
 ##TECHNICAL
 * CONTROLS
@@ -66,12 +68,44 @@ Use coins in shop -> get upgrades -> play game
         * EnemyKnight
         * EnemyBat
         * *EnemyTurret
-        * EnemyFlamie
+        * *EnemyFlamie
     * Level
 
 ##MVP MILESTONES
-
+###Week 1
+* Character
+* 2 rooms
+* doors area
+* enemy
+* exit and continue doors
+    * interaction
+*controls
+    * left, right, jump, attack
+* mainScene
+    * play
+* coins
+###Week 2
+* 1-2 more room
+* 1-2 more enemy
+* tighten control
+* difficulty scaling
+* randomize/procedural room order
+###Week 3
+* store
+    * improving character
+* art
+###Week 4
+* polish
+* tutorial
+###Week 5
+* publishing things
+    * description, ads, etc
 
  
 ##GENERAL/ADDITIONAL NOTES
-
+* Possible door mechanic ideas
+    * At the end of every room, have 3 door options where you skip a certain number of rooms forward
+        * move 1, 3, or 5 rooms forward
+        * limit number of rooms you can go through to 20(subject to change)
+        * *bosses every set number of rooms (every 10th = 10 bosses, every 20th = 5 bosses, etc)
+    * continue/exit doors (see above under Gameplay Mechanics subjection "door mechanics")
