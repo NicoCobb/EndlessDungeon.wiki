@@ -83,7 +83,7 @@ Use coins in shop -> get upgrades -> play game
     * left, right, jump, attack
 * mainScene
     * play
-* coins    
+* coins
 
 ###Week 2
 * 1-2 more room
