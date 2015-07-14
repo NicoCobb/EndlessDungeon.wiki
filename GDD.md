@@ -90,16 +90,16 @@ Use coins in shop -> get upgrades -> play game
 * 1-2 more enemy
 * tighten control
 * difficulty scaling
-* randomize/procedural room order    
+* randomize/procedural room order
 
 ###Week 3
 * store
     * improving character
-* art    
+* art
 
 ###Week 4
 * polish
-* tutorial    
+* tutorial
 
 ###Week 5
 * publishing things
