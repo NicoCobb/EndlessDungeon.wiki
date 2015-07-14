@@ -83,20 +83,20 @@ Use coins in shop -> get upgrades -> play game
     * left, right, jump, attack
 * mainScene
     * play
-* coins
+* coins    
 ###Week 2
 * 1-2 more room
 * 1-2 more enemy
 * tighten control
 * difficulty scaling
-* randomize/procedural room order
+* randomize/procedural room order    
 ###Week 3
 * store
     * improving character
-* art
+* art    
 ###Week 4
 * polish
-* tutorial
+* tutorial    
 ###Week 5
 * publishing things
     * description, ads, etc
